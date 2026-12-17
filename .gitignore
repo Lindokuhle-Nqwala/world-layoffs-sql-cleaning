@@ -1,0 +1,20 @@
+# Data files (download from Kaggle instead)
+*.csv
+*.xlsx
+
+# SQL Server database and backup files
+*.mdf
+*.ndf
+*.ldf
+*.bak
+
+# SSMS / Visual Studio
+.vs/
+*.suo
+*.ssmssln
+*.ssmssqlproj
+
+# OS files
+Thumbs.db
+desktop.ini
+.DS_Store
