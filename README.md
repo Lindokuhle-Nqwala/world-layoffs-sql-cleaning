@@ -47,6 +47,18 @@ You need SQL Server 2016 or later, and SSMS.
 3. Follow the wizard notes in step A2, naming the table `layoffs_raw`.
 4. Run the rest one block at a time, checking each result.
 
+## Results
+
+Step A3 run in SSMS:
+
+| raw_rows | clean_rows | rows_with_date | rows_with_total |
+|---|---|---|---|
+| 2361 | 2361 | 2360 | 1621 |
+
+All 2,361 imported rows came through the type conversion. One row has no date and 740 rows have no `total_laid_off`. Those stay NULL instead of being set to 0 (see step 3 of the script).
+
+![Step A3 results in SSMS](images/a3_type_conversion_results.png)
+
 ## Problems and fixes
 
 | Problem | Cause | Fix |
